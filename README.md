@@ -50,6 +50,8 @@ Five incremental MATLAB/Simulink motor–flywheel models and an [integrated trai
 
 A separate [rail storage dispatch study](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/tree/main/research/rail-dispatch) compares schedule-informed and voltage-feedback control using an aggregate storage model and matched terminal states. Its 100-scenario synthetic test finds a small mean increment of 0.0827 kWh (about 0.099%), documented in an unpublished working manuscript.
 
+<a href="https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB#f7-mechanical-design"><img src="https://raw.githubusercontent.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/main/mechanical-design/f7-assembly-views.jpg" alt="F7 flywheel test bench in SolidWorks, with the side guards fitted on the left and removed on the right to show the flywheel, bearing housings and motor." width="480"></a>
+
 ### [Hengqin Enterprise Map and Data Preparation](https://github.com/chengmiao2005/Hengqin-Tax-Map-Visualization-System)
 **HTML/CSS/JavaScript · Leaflet · Python · Excel Data Preparation · Web GIS**
 
