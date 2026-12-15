@@ -1,5 +1,7 @@
 # Cheng Miao
 
+Admitted to the **[MSc in Integrated Circuits & Microelectronics](https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-integrated-circuits-and-microelectronics)** at **Nanyang Technological University (NTU Singapore)** for the August 2027 intake.
+
 Undergraduate in **Electronic and Information Engineering** at **Macau University of Science and Technology (MUST)**.
 
 My main interests are **digital hardware design, semiconductor device characterisation, embedded and control systems, signal processing, and power electronics**. This profile highlights selected engineering projects and technical work.
