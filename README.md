@@ -11,9 +11,11 @@ I’ve been admitted to the [MSc in Integrated Circuits & Microelectronics](http
 ## Power conversion
 
 **[Flywheel energy recovery for rail braking](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB) · Final-year project**  
-I modelled a bidirectional DC/DC converter and a flywheel drive in MATLAB and Simulink. In [one 90-second simulation](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/blob/main/integrated-system/docs/PROJECT_REPORT_CN.md), the controller lowered the peak DC bus voltage from **68.71 V to 67.05 V**. Both runs included the energy needed to restore the flywheel to 3,000 rpm. With control enabled, the system drew **1.46% less energy** than in the bypass run.
+I designed the [48 V test bench in SolidWorks](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB#f7-mechanical-design) and sent the drawings for fabrication. In our [one-second braking simulation](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/tree/main/bench-1s), the flywheel slowed from 1,780 to 1,451 rpm. The DC supply received **61.08 J**. Restoring speed took 1.75 seconds and drew **94.30 J**. We still need to measure both quantities on the bench.
 
-I also designed a 48 V test bench in SolidWorks and sent the drawings for fabrication.
+<a href="https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/tree/main/bench-1s"><img src="https://raw.githubusercontent.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/main/bench-1s/results/reserve.png" width="620" alt="MATLAB simulation of one second of flywheel braking, followed by a two-second hold and 1.75 seconds of recharging"></a>
+
+In a [separate 90-second rail simulation](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/blob/main/integrated-system/docs/PROJECT_REPORT_CN.md), I counted the energy needed to restore 3,000 rpm. The controller reduced peak bus voltage from 68.71 to 67.05 V and cut energy drawn from the source by **1.46%** against bypass.
 
 **[LM5175 converter losses](https://github.com/chengmiao2005/LM5175-Power-Loss-Analysis) · Python and MATLAB**  
 I compared [TI’s published measurements](https://www.ti.com/lit/pdf/tiduci0#page=9) at eight loads with the output set to 5 V. At full load, raising the input from 8 V to 12 V cut efficiency by just 1.03 percentage points, but the board dissipated [0.28 W more](https://github.com/chengmiao2005/LM5175-Power-Loss-Analysis/blob/main/curves.svg).

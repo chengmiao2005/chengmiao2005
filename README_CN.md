@@ -12,11 +12,11 @@
 
 ### [轨道交通制动能量回收与飞轮储能](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB) · 本科毕业设计
 
-列车制动时，回馈电流会抬高直流母线电压。我在 MATLAB 和 Simulink 中搭建双向 DC/DC 变换器和飞轮电机模型，用带反电动势前馈的 PI 电流环控制充放电。
+我用 SolidWorks 设计了 [48 V 飞轮试验台](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB#f7-mechanical-design)，装配模型和图纸已送厂加工。在我们的[一秒回馈仿真](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/blob/main/bench-1s/README_CN.md)中，飞轮从 1780 降到 1451 转/分，主电源净收回 **61.08 J**。随后用 1.75 秒恢复转速，消耗 **94.30 J**。两项电量都还有待实测。
 
-**飞轮原本就有储能，怎么判断节省了多少电？** 我让启用和旁路两组仿真都从 3,000 rpm 开始，结束时也恢复到这个转速，把恢复用电计入总量。供电 57 V、线路电阻 0.45 Ω 时，母线电压采样峰值从 **68.71 V 降至 67.05 V**，90 秒内电源供能减少 **1.46%**。[整机模型](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/tree/main/integrated-system) · [工况与计算过程](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/blob/main/integrated-system/docs/PROJECT_REPORT_CN.md)
+<a href="https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/tree/main/bench-1s"><img src="https://raw.githubusercontent.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/main/bench-1s/results/reserve.png" width="620" alt="MATLAB 仿真曲线，从上到下依次为直流功率、飞轮转速和电机转矩。绿色为回馈，橙色为补速。"></a>
 
-我还用 SolidWorks 设计了 [48 V 飞轮试验台](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB#f7-mechanical-design)，已将装配模型和图纸送厂加工。试验台的性能还需实测。
+在另一组 [90 秒列车仿真](https://github.com/chengmiao2005/Flywheel-Energy-Storage-System-MATLAB/blob/main/integrated-system/docs/PROJECT_REPORT_CN.md)中，我用 MATLAB 和 Simulink 建立双向 DC/DC 变换器与飞轮电机模型。把恢复到 3000 转/分的用电也计入后，与旁路工况相比，母线电压峰值从 68.71 V 降到 67.05 V，电源供能减少 **1.46%**。
 
 ### [LM5175 升降压电源的效率与损耗](https://github.com/chengmiao2005/LM5175-Power-Loss-Analysis)
 
